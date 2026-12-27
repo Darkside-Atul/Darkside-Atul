@@ -1,6 +1,6 @@
 
 👋 Hi, I’m Atul Kumar!  
-👀 Currently, a high school student who is paving his way to something greater. I’m deeply interested in AI, ML, finance, coding, psychology, and aerospace, all with a focus on making a positive impact on the world.  
+👀 Currently, a university student who is paving his way to something greater. I’m deeply interested in AI, ML, finance, coding, psychology, and aerospace, all with a focus on making a positive impact on the world.  
 🌟 I’ve built reinforcement learning models for AWS DeepRacer and am currently a trainee at Inkfuse, gaining hands-on experience in the tech space.  
 🌱 Always eager to learn, I’m expanding my skills in machine learning, finance, and psychology, looking for exciting opportunities and collaborations to apply these fields in innovative ways.  
 📫 Reach me on- 
